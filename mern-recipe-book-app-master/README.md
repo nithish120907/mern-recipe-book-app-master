@@ -1,6 +1,6 @@
 # Recipe Book Application - MERN Stack
 
-Live Site URL : [Recipe Book](https://flavor-verse.netlify.app/)
+
 
 This project is a full-stack web application built using React for the frontend and Express.js with MongoDB for the backend. The frontend uses various packages such as Formik, Yup, FontAwesome, and React-Axios to create a sign-up page with form validation and file upload, a home page with a search bar to fetch data from Spoonacular API, and a profile page that displays user details and saved recipes.
 
@@ -116,20 +116,7 @@ Your project should now be live and accessible via the new domain name.
 
 Make sure to test your application thoroughly after deployment to ensure that everything is working as expected.
 
-## Screenshots
-## Video
-https://github.com/prakash-s-2210/mern-recipe-book-app/assets/94909544/6ebb4392-f9f8-4d7f-9319-22fd571321e1
-## Register Page Screenshot
-![Register](https://github.com/prakash-s-2210/mern-recipe-book-app/assets/94909544/2bafd98e-56e2-45c2-9319-7bf1732e8a73)
-## Login Page Screenshot
- ![Login](https://github.com/prakash-s-2210/mern-recipe-book-app/assets/94909544/707a6cbd-494a-4e3b-b82e-04713477cca1)
-
-## Home Page Screenshot
-![home](https://github.com/prakash-s-2210/mern-recipe-book-app/assets/94909544/e5c88f6f-a5f1-4b57-8768-d18eb8bd45da)
-## Profile Page Screenshot
-![profile](https://github.com/prakash-s-2210/mern-recipe-book-app/assets/94909544/e522b101-bf15-4925-af76-7b0fcd72bc42)
 
  ## Author
-
-- [Prakash S](https://www.linkedin.com/in/prakash2210/)
+- [K Nithish Naidu](https://www.linkedin.com/in/nithish-naidu-778854340)
 
